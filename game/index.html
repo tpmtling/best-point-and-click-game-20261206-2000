@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mothlight — The Keeper's Last Lamp</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1020; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #stage { position: relative; width: 1280px; height: 720px; }
+  canvas { display: block; width: 1280px; height: 720px; cursor: default; }
+  #help {
+    position: absolute; left: 0; right: 0; bottom: -24px;
+    color: #8fa3c8; font: 13px/1.4 system-ui, sans-serif; text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">Click a glowing spot to inspect it &middot; click an inventory item, then a spot, to use it &middot; keys 1/2/3 pick a spot, Enter uses it, Tab picks an item, R restarts</div>
+</div>
+<script src="src/audio.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/inventory.js"></script>
+<script src="src/hotspots.js"></script>
+<script src="src/scene.js"></script>
+<script src="src/game.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
